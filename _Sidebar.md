@@ -1,9 +1,9 @@
 ### Kontakt
 
 ### Projektet
-#### - Problemstilling
-### Logbogen
 
+### Logbogen
+#### Uge 7
 ### Kode
 
 ### Arkitektur
