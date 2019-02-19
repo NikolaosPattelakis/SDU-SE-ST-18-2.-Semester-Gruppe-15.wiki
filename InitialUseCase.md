@@ -1,1 +1,1 @@
-![UseCase](C:\Users\Oliver\Documents\GitKrakenStuff\2. semesterprojekt\SDU-SE-ST-18-2.-Semester-Gruppe-15\Diagrammer\UseCaseInitial)
+![UseCase](C:\Users\Oliver\Documents\GitKrakenStuff\2. semesterprojekt\SDU-SE-ST-18-2.-Semester-Gruppe-15\Diagrammer\UseCaseInitial.png)
