@@ -19,6 +19,6 @@
 * Discord: 
 
 ### Sander Bjarne Knudsen
-* Mobil: 
-* SDU-mail: 
-* Discord: 
+* Mobil: 42783610
+* SDU-mail: saknu18@student.sdu.dk
+* Discord: Bonge<>#3213
