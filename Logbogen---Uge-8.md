@@ -18,3 +18,4 @@
 
 # Til næste gang 
 * Vejlederaftalen skal godkendes af vejlederen. 
+* Få Marcus inviteret til Discord gruppen, gruppens GitHub og gruppens GitKraken.
