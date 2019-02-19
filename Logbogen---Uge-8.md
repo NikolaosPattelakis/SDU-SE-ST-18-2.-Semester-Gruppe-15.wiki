@@ -14,7 +14,7 @@
   * Oliver: idémand, analysator og kontaktskaber. 
   * Sander: Specialist, formidler og afslutter. 
 * Gruppen er begyndt at diskutere eventuelle projektforslag. 
-  * Gruppen er blevet enige om at arbejde med 
+  * Gruppen er blevet enige om at socialstyrelsens sagsudredning, som så vidt muligt overholder GDPR, vil kunne være en god idé at arbejde med.
 
 # Til næste gang 
 * Vejlederaftalen skal godkendes af vejlederen. 
