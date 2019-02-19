@@ -1,1 +1,1 @@
-![UseCase] (C:\Users\Lupo\Documents\SDU-SE-ST-18-2.-Semester-Gruppe-15\Diagrammer\UseCaseInitial.png)
+![UseCase] (https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/Diagrammer/UseCaseInitial.png)
