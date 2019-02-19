@@ -1,9 +1,9 @@
-### Lasse
+### Lasse Julgaard Mumm
 * Mobil: 
 * SDU-mail: 
 * Discord: 
 
-### Marcus
+### Marcus Buus Raae
 * Mobil: 
 * SDU-mail: 
 * Discord: 
@@ -18,7 +18,7 @@
 * SDU-mail: olpic15@student.sdu.dk
 * Discord: 
 
-### Sander
+### Sander Bjarne Knudsen
 * Mobil: 
 * SDU-mail: 
 * Discord: 
