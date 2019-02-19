@@ -1,6 +1,6 @@
 **Skrevet og vedligeholdt af:**
-* *Lasse*
-* *Marcus*
+* *Lasse Julsgaard Mumm*
+* *Marcus Buus Raae*
 * *Nikolaos Pattelakis*
 * *Oliver Pickardt*
-* *Sander*
+* *Sander Bjarne Knudsen*
