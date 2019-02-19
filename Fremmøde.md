@@ -1,4 +1,4 @@
-## Dette er vores wiki dedikeret til fremmøde!
+
 ### Betydninger
 * Y betyder at man mødte op
 * N betyder at man ikke mødte op
