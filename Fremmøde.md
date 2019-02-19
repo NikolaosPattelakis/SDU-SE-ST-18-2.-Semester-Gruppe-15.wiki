@@ -2,8 +2,6 @@
 ### Betydninger
 * Y betyder at man mødte op
 * N betyder at man ikke mødte op
-* R betyder at man var referent den uge
-* O betyder at man var ordstyrer
 * H betyder hjemmemøde over Discord
 
 ### Fremmøde:
