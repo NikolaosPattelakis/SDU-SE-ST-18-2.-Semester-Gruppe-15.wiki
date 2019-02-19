@@ -19,3 +19,4 @@
 # Til næste gang 
 * Vejlederaftalen skal godkendes af vejlederen. 
 * Få Marcus inviteret til gruppens Discord gruppe, gruppens GitHub og gruppens GitKraken.
+* Få gjort projektgrundlaget klar til aflevering.
