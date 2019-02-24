@@ -17,6 +17,7 @@
   * Gruppen er blevet enige om at socialstyrelsens sagsudredning, som så vidt muligt overholder GDPR, vil kunne være en god idé at arbejde med.
 
 # Til næste gang 
-* Vejlederaftalen skal godkendes af vejlederen. 
+* Vejlederaftalen skal godkendes af vejlederen (lige efter dette møde).
 * Få Marcus inviteret til gruppens Discord gruppe, gruppens GitHub og gruppens GitKraken.
 * Få gjort projektgrundlaget klar til aflevering.
+* Alle skal se på brugsmønstermodeller: finde aktører og brugsmønstre.
