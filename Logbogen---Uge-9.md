@@ -13,4 +13,5 @@
 
 ### Til næste gang
 * Alle skal læse deres tildelte afsnit i dokumentet "voksensudredningsmetoden" grundigt igennem og finde relationer mellem aktører og brugsmønstre.
+* Alle skal kunne præsentere deres tildelte afsnit for resten af gruppen.
 * Alle skal læse/skimme de andre afsnit i dokumentet "voksensudredningsmetoden" godt nok igennem til at få en nogenlunde forståelse for disse.
