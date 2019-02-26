@@ -6,6 +6,7 @@ https://docs.google.com/document/d/1Uuuaf71T-1PIyDe-fZ7ITle2yZG2bRgH0ELKwLPM0W0/
 
 ### Voksenudredningsmetoden
 https://socialstyrelsen.dk/tvaergaende-omrader/sagsbehandling/voksenudredningsmetoden/viden-og-metoder/dhuv-metodehandbogen
+
 https://socialstyrelsen.dk/udgivelser/vum
 
 
