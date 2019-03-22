@@ -5,11 +5,11 @@
 * H betyder hjemmemøde over Discord
 
 ### Fremmøde:
-| Uge | Lasse  | Marcus |  Niko  | Oliver | Sander |
-|-----|--------|--------|--------|--------|--------|
-|  7  |   Y    |   N    |   Y    |   Y    |   Y    |
-|  8  |   Y    |   N    |   Y    |   Y    |   Y    |
-|  9  |   Y    |   N    |   H    |   Y    |   N    |
-| 10  |   Y    |   N    |   Y    |   N    |   Y    |
-| 11  |   Y    |   N    |   N    |   Y    |   Y    |
-| 12  |       |       |       |       |       |
+| Uge | Lasse  |  Niko  | Oliver | Sander |
+|-----|--------|--------|--------|--------|
+|  7  |   Y    |   Y    |   Y    |   Y    |
+|  8  |   Y    |   Y    |   Y    |   Y    |
+|  9  |   Y    |   H    |   Y    |   N    |
+| 10  |   Y    |   Y    |   N    |   Y    |
+| 11  |   Y    |   N    |   Y    |   Y    |
+| 12  |   Y    |   Y    |   Y    |   Y    |
