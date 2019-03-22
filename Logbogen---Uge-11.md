@@ -1,5 +1,5 @@
 ### Fra sidst 
-* Intet.
+* Alle har læst de nedskrevne spørgsmål fra mødet med EG Team Online og taget stilling til disse.
 
 ### Nyt på dagen
 
