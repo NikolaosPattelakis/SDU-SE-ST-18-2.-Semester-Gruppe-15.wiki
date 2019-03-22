@@ -11,7 +11,7 @@
 ### Oliver Pickardt
 * Mobil: 20712933
 * SDU-mail: olpic15@student.sdu.dk
-* Discord: 
+* Discord: Alelia#5707
 
 ### Sander Bjarne Knudsen
 * Mobil: 42783610
