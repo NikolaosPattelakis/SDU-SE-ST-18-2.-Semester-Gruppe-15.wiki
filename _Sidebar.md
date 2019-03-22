@@ -15,6 +15,7 @@
 + [Uge 9](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Logbogen---Uge-9)
 + [Uge 10](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Logbogen---Uge-10)
 + [Uge 11](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Logbogen---Uge-11)
++ [Uge 12](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Logbogen---Uge-12)
 
 **Kode**
 
