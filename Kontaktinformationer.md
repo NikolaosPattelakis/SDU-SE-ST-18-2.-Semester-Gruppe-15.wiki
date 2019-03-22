@@ -3,11 +3,6 @@
 * SDU-mail: 
 * Discord: 
 
-### Marcus Buus Raae
-* Mobil: 
-* SDU-mail: 
-* Discord: 
-
 ### Nikolaos Pattelakis
 * Mobil: 27980484
 * SDU-mail: nipat10@student.sdu.dk
