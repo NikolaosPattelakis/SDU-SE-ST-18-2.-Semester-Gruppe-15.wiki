@@ -15,8 +15,20 @@
 
 
 **Design og krav**
-+ Diagrammer
-  + [Initial use-case sketch](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/InitialUseCase)
+
+
+**Brugsmønstre**
++ [Initial use-case sketch](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/InitialUseCase)
++ [Aktørliste](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Brugsm%C3%B8nstre/Akt%C3%B8rliste.pdf)
++ [Brugsmønstreliste](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Brugsm%C3%B8nstre/Brugsm%C3%B8nstreliste.pdf)
++ [Brugsmønstrediagram](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Brugsm%C3%B8nstre/Brugsm%C3%B8nster-diagram.png
+
+
+**Kode**
+
+**Arkitektur**
++ [Login og rolle, domænemodel](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Brugsm%C3%B8nstre/Login%20og%20Rolle%20Dom%C3%A6nemodel.png)
++ [Sag, domænemodel](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Brugsm%C3%B8nstre/Sag.png)
 
 **Logbogen**
 + [Uge 7](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Logbogen---Uge-7)
@@ -25,8 +37,3 @@
 + [Uge 10](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Logbogen---Uge-10)
 + [Uge 11](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Logbogen---Uge-11)
 + [Uge 12](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Logbogen---Uge-12)
-
-**Kode**
-
-**Arkitektur**
-
