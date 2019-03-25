@@ -1,6 +1,7 @@
 **Praktisk**
 + [Fremmøde](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Fremmøde)
 + [Opgave-løsning](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Opgave-l%C3%B8sning)
++ [Scrum-møder](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Scrum-m%C3%B8der)
 + [Links](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Links)
 + [Kontaktinformationer](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Kontaktinformationer)
 
