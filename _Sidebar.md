@@ -6,6 +6,9 @@
 + [Kontaktinformationer](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/Kontaktinformationer)
 
 **Projektet**
++ [Projekt-forslag](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Projektforslag/Gruppe%2015%20Projektforslag.pdf)
++ [Inceptionsdokument](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Inceptionsdokument/Gruppe%2015%20inceptionsdokument.pdf)
+
 
 **Design og krav**
 + Diagrammer
