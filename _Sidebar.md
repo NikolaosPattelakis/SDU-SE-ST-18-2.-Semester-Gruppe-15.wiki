@@ -21,7 +21,7 @@
 + [Initial use-case sketch](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/wiki/InitialUseCase)
 + [Aktørliste](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Brugsm%C3%B8nstre/Akt%C3%B8rliste.pdf)
 + [Brugsmønstreliste](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Brugsm%C3%B8nstre/Brugsm%C3%B8nstreliste.pdf)
-+ [Brugsmønstrediagram](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Brugsm%C3%B8nstre/Brugsm%C3%B8nster-diagram.png
++ [Brugsmønstrediagram](https://github.com/NikolaosPattelakis/SDU-SE-ST-18-2.-Semester-Gruppe-15/blob/master/Dokumenter/Brugsm%C3%B8nstre/Brugsm%C3%B8nster-diagram.png)
 
 
 **Kode**
