@@ -7,8 +7,3 @@
 * Mobil: 20712933
 * SDU-mail: olpic15@student.sdu.dk
 * Discord: Alelia#5707
-
-### Sander Bjarne Knudsen
-* Mobil: 42783610
-* SDU-mail: saknu18@student.sdu.dk
-* Discord: Bonge<>#3213
